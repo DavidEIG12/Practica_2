@@ -1,0 +1,29 @@
+.nf {
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.nf .ghost {
+  font-size: 4rem;
+  filter: drop-shadow(0 6px 18px rgba(255,255,255,0.15));
+  margin-bottom: 0.5rem;
+}
+
+.nf h2 {
+  color: #ff6b00;
+  margin: 0.5rem 0 0.25rem;
+}
+
+.nf p {
+  color: #c8b8d9;
+}
+
+.nf .btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.5rem 0.75rem;
+  background: #ff6b00;
+  color: #1b121e;
+  border-radius: 6px;
+  text-decoration: none;
+}

@@ -1,1 +1,86 @@
-/* You can add global styles to this file, and also import other style files */
+/* Tema global Halloween */
+:root {
+	--hw-bg: #0f0b13; /* fondo oscuro púrpura */
+	--hw-bg-2: #160f1e;
+	--hw-card: #1c1624;
+	--hw-text: #f4e9ff;
+	--hw-accent: #ff6b00; /* naranja calabaza */
+	--hw-accent-2: #ffb703; /* dorado */
+	--hw-danger: #ff4d6d; /* rojo fantasma */
+	--hw-success: #9be564; /* verde monstruo */
+}
+
+html, body {
+	height: 100%;
+}
+
+body {
+	margin: 0;
+	background: radial-gradient(circle at 20% 10%, rgba(255,107,0,0.08), transparent 40%),
+							radial-gradient(circle at 80% 0%, rgba(255,183,3,0.06), transparent 45%),
+							linear-gradient(180deg, var(--hw-bg), var(--hw-bg-2));
+	color: var(--hw-text);
+	font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+/* Contenedor principal */
+app-root, app-catalogo-hw {
+	display: block;
+}
+
+/* Centrar el contenido principal */
+main {
+	max-width: 1100px;
+	margin-inline: auto;
+	padding: 1rem;
+}
+
+/* Cabecera simple para la demo */
+header.hw {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+	padding: 1rem 1.25rem;
+	background: linear-gradient(90deg, rgba(255,107,0,0.15), transparent);
+	border-bottom: 1px solid #2a2034;
+}
+
+header.hw .brand {
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+	font-weight: 700;
+	color: var(--hw-accent);
+}
+
+header.hw .brand .emoji {
+	filter: drop-shadow(0 2px 6px rgba(255,107,0,0.6));
+}
+
+header.hw nav a {
+	color: var(--hw-text);
+	text-decoration: none;
+	padding: 0.25rem 0.5rem;
+	border-radius: 4px;
+}
+
+header.hw nav a:hover {
+	background: rgba(255,107,0,0.1);
+}
+
+header.hw nav a.active {
+	background: rgba(255,107,0,0.2);
+	border: 1px solid rgba(255,183,3,0.5);
+	color: var(--hw-accent-2);
+}
+
+/* Footer */
+footer.hw {
+	margin-top: 2rem;
+	padding: 1rem;
+	text-align: center;
+	color: #c8b8d9;
+	border-top: 1px solid #2a2034;
+	background: linear-gradient(180deg, transparent, rgba(255,107,0,0.06));
+}

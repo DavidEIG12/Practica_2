@@ -1,0 +1,111 @@
+:host {
+	display: block;
+}
+
+.catalogo {
+	padding: 1rem;
+	max-width: 1000px;
+	margin-inline: auto;
+}
+
+.catalogo h2 {
+	color: #ff6b00; /* naranja calabaza */
+	text-align: center;
+	margin-bottom: 1rem;
+}
+
+.grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+	gap: 1rem;
+}
+
+.card {
+	background: #1f1b24;
+	color: #f3f3f3;
+	border: 1px solid #3a2f45;
+	border-radius: 8px;
+	padding: 0.75rem;
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+	box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+	position: relative;
+	overflow: hidden;
+}
+
+.img {
+	display: block;
+	width: 100%;
+	aspect-ratio: 4 / 3; /* mantiene proporción consistente */
+	object-fit: cover; /* recorta sin deformar */
+	object-position: center center; /* centra el encuadre */
+	margin-inline: auto; /* por si el ancho no es 100% en algún breakpoint */
+	border-radius: 6px;
+}
+
+.info {
+	display: grid;
+	grid-template-columns: 1fr auto;
+	align-items: center;
+	gap: 0.25rem 0.5rem;
+}
+
+.info h3 {
+	margin: 0;
+	grid-column: 1 / -1;
+}
+
+.precio {
+	font-weight: bold;
+	color: #ffb703;
+}
+
+.estado {
+	justify-self: end;
+	font-size: 0.9rem;
+	color: #9be564;
+}
+
+.estado.no-disponible {
+	color: #ff4d6d;
+}
+
+.btn {
+	margin-top: auto;
+	padding: 0.5rem 0.75rem;
+	background: #ff6b00;
+	color: #1b121e;
+	border: none;
+	border-radius: 6px;
+	cursor: pointer;
+	transition: filter 0.2s ease;
+}
+
+.btn:hover:not(:disabled) {
+	filter: brightness(1.1);
+}
+
+.btn:disabled {
+	background: #555;
+	color: #ccc;
+	cursor: not-allowed;
+}
+
+.badge {
+	position: absolute;
+	top: 10px;
+	right: -12px;
+	background: #ff4d6d;
+	color: #1b121e;
+	font-weight: 800;
+	padding: 0.25rem 0.5rem;
+	transform: rotate(10deg);
+	border-radius: 4px;
+	box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+.btn.btn-agotado {
+	background: #3a2f45;
+	color: #d6c9e6;
+}

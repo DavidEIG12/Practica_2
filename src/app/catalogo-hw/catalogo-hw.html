@@ -1,1 +1,25 @@
-<p>catalogo-hw works!</p>
+<section class="catalogo">
+	<h2>Catálogo de Halloween</h2>
+
+	<div class="grid">
+		<div class="card" *ngFor="let p of productos">
+			<img class="img" [src]="p.getImagen()" [alt]="p.getNombre()" />
+			<div class="badge" *ngIf="!p.getDisponible()">AGOTADO</div>
+			<div class="info">
+				<h3>{{ p.getNombre() }}</h3>
+				<p class="precio">{{ p.getPrecio() }} €</p>
+				<p class="estado" [class.no-disponible]="!p.getDisponible()">
+					{{ p.getDisponible() ? 'Disponible' : 'Agotado' }}
+				</p>
+			</div>
+			<button
+				class="btn"
+				[class.btn-agotado]="!p.getDisponible()"
+				title="{{ p.getDisponible() ? 'Añadir al carrito' : 'Producto no disponible' }}"
+				(click)="comprarProducto(p)"
+			>
+				{{ p.getDisponible() ? 'Comprar' : 'No disponible' }}
+			</button>
+		</div>
+	</div>
+</section>

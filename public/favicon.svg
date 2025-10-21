@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Static neon pumpkin favicon -->
+  <defs>
+    <!-- Outer glow -->
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="2.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- subtle background glow ellipse -->
+  <ellipse cx="32" cy="36" rx="23" ry="19" fill="#ff6b00" opacity="0.2"/>
+
+  <!-- stem -->
+  <rect x="29" y="12" width="6" height="10" rx="2" fill="#4d9c2d"/>
+
+  <!-- pumpkin body with neon stroke -->
+  <ellipse cx="32" cy="36" rx="22" ry="18" fill="#1b121e" stroke="#ff6b00" stroke-width="2.8" filter="url(#glow)"/>
+
+  <!-- inner body fill to give orange tint -->
+  <ellipse cx="32" cy="36" rx="21" ry="17" fill="#ff6b00" opacity="0.18"/>
+
+  <!-- ridges (subtle) -->
+  <ellipse cx="26" cy="36" rx="16" ry="14" fill="none" stroke="#ffb703" stroke-opacity="0.25"/>
+  <ellipse cx="38" cy="36" rx="16" ry="14" fill="none" stroke="#ffb703" stroke-opacity="0.25"/>
+
+  <!-- eyes -->
+  <polygon points="24,30 30,30 27,25" fill="#ffb703" filter="url(#glow)"/>
+  <polygon points="34,30 40,30 37,25" fill="#ffb703" filter="url(#glow)"/>
+
+  <!-- mouth -->
+  <path d="M22 39 Q32 46 42 39 L42 42 Q32 49 22 42 Z" fill="#ffb703" filter="url(#glow)"/>
+</svg>
